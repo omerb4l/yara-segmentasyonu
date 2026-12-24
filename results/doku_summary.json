@@ -1,0 +1,268 @@
+{
+ "cv_given": {
+  "images": 106,
+  "pixel_accuracy": 0.8214410674809549,
+  "dominant_accuracy": 0.8490566037735849,
+  "dominant_ci": [
+   0.7687951701145022,
+   0.9049022268644202
+  ],
+  "share_error_points": 11.288621776410777,
+  "confusion": [
+   [
+    151087,
+    13353,
+    1906
+   ],
+   [
+    21768,
+    41906,
+    1255
+   ],
+   [
+    4016,
+    2611,
+    13606
+   ]
+  ],
+  "classes": {
+   "granulation": {
+    "dice": 0.8804167625729494,
+    "precision": 0.854221438223338,
+    "recall": 0.9082695105382756,
+    "images": 93,
+    "dominant_images": 72,
+    "dominant_found": 67
+   },
+   "slough": {
+    "dice": 0.6825137012516389,
+    "precision": 0.7241403144980127,
+    "recall": 0.6454126815444563,
+    "images": 74,
+    "dominant_images": 25,
+    "dominant_found": 16
+   },
+   "necrosis": {
+    "dice": 0.7354594594594595,
+    "precision": 0.8114749209757262,
+    "recall": 0.6724657737359759,
+    "images": 14,
+    "dominant_images": 9,
+    "dominant_found": 7
+   }
+  }
+ },
+ "cv_auto": {
+  "images": 105,
+  "pixel_accuracy": 0.8409172891105585,
+  "dominant_accuracy": 0.8761904761904762,
+  "dominant_ci": [
+   0.7996263614011153,
+   0.9261990582913552
+  ],
+  "share_error_points": 11.358073475830006,
+  "confusion": [
+   [
+    134227,
+    10354,
+    1333
+   ],
+   [
+    15729,
+    26933,
+    775
+   ],
+   [
+    3053,
+    1832,
+    13681
+   ]
+  ],
+  "classes": {
+   "granulation": {
+    "dice": 0.8980707406255123,
+    "precision": 0.8772490507094354,
+    "recall": 0.9199048754745947,
+    "images": 92,
+    "dominant_images": 74,
+    "dominant_found": 70
+   },
+   "slough": {
+    "dice": 0.652478317747953,
+    "precision": 0.6884889695544365,
+    "recall": 0.620047425006331,
+    "images": 73,
+    "dominant_images": 21,
+    "dominant_found": 14
+   },
+   "necrosis": {
+    "dice": 0.7964488429631785,
+    "precision": 0.8664893280131737,
+    "recall": 0.7368846278142842,
+    "images": 14,
+    "dominant_images": 10,
+    "dominant_found": 8
+   }
+  }
+ },
+ "cv_color": {
+  "images": 106,
+  "pixel_accuracy": 0.7833309477233329,
+  "dominant_accuracy": 0.7735849056603774,
+  "dominant_ci": [
+   0.6851667228942294,
+   0.8428663720351962
+  ],
+  "share_error_points": 15.304614766803452,
+  "confusion": [
+   [
+    147784,
+    12003,
+    6559
+   ],
+   [
+    25642,
+    36573,
+    2714
+   ],
+   [
+    6664,
+    912,
+    12657
+   ]
+  ],
+  "classes": {
+   "granulation": {
+    "dice": 0.8531676846517106,
+    "precision": 0.8206119162640901,
+    "recall": 0.8884133072030587,
+    "images": 93,
+    "dominant_images": 72,
+    "dominant_found": 59
+   },
+   "slough": {
+    "dice": 0.6392931120375469,
+    "precision": 0.7390276430649855,
+    "recall": 0.563276810054059,
+    "images": 74,
+    "dominant_images": 25,
+    "dominant_found": 17
+   },
+   "necrosis": {
+    "dice": 0.6003842231340275,
+    "precision": 0.5771545827633379,
+    "recall": 0.6255622003657392,
+    "images": 14,
+    "dominant_images": 9,
+    "dominant_found": 6
+   }
+  }
+ },
+ "external": {
+  "images": 13,
+  "pixel_accuracy": 0.9526049863890896,
+  "dominant_accuracy": 1.0,
+  "dominant_ci": [
+   0.7718981569447084,
+   1.0
+  ],
+  "share_error_points": 5.55515637178185,
+  "confusion": [
+   [
+    219851,
+    5345,
+    52
+   ],
+   [
+    5624,
+    26797,
+    2019
+   ],
+   [
+    952,
+    41,
+    35405
+   ]
+  ],
+  "classes": {
+   "granulation": {
+    "dice": 0.9734920019925831,
+    "precision": 0.9709575271500307,
+    "recall": 0.9760397428612019,
+    "images": 8,
+    "dominant_images": 8,
+    "dominant_found": 8
+   },
+   "slough": {
+    "dice": 0.8044369061735437,
+    "precision": 0.8326445639001958,
+    "recall": 0.7780778164924507,
+    "images": 5,
+    "dominant_images": 3,
+    "dominant_found": 3
+   },
+   "necrosis": {
+    "dice": 0.958523973251753,
+    "precision": 0.9447379656313374,
+    "recall": 0.9727182812242431,
+    "images": 2,
+    "dominant_images": 2,
+    "dominant_found": 2
+   }
+  }
+ },
+ "external_color": {
+  "images": 13,
+  "pixel_accuracy": 0.9555500766669144,
+  "dominant_accuracy": 1.0,
+  "dominant_ci": [
+   0.7718981569447084,
+   1.0
+  ],
+  "share_error_points": 3.401234812655144,
+  "confusion": [
+   [
+    220825,
+    4279,
+    144
+   ],
+   [
+    5385,
+    29020,
+    35
+   ],
+   [
+    2972,
+    346,
+    33080
+   ]
+  ],
+  "classes": {
+   "granulation": {
+    "dice": 0.9718768567216073,
+    "precision": 0.9635355307135813,
+    "recall": 0.9803638656059099,
+    "images": 8,
+    "dominant_images": 8,
+    "dominant_found": 8
+   },
+   "slough": {
+    "dice": 0.8524638319747374,
+    "precision": 0.8625352949918265,
+    "recall": 0.8426248548199767,
+    "images": 5,
+    "dominant_images": 3,
+    "dominant_found": 3
+   },
+   "necrosis": {
+    "dice": 0.9497968617655081,
+    "precision": 0.994617998135843,
+    "recall": 0.9088411451178636,
+    "images": 2,
+    "dominant_images": 2,
+    "dominant_found": 2
+   }
+  }
+ },
+ "auto_coverage": 0.8266814574486696
+}

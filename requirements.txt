@@ -1,0 +1,15 @@
+albumentations==2.0.8
+fastapi==0.168.0
+httpx==0.29.0
+matplotlib==3.11.2
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pandas==3.1.2
+pytest==9.2.0
+python-multipart==0.0.34
+scikit-image==0.26.0
+scipy==1.18.1
+segmentation_models_pytorch==0.6.0
+torch==2.15.0
+torchvision==0.29.2
+uvicorn==0.56.0

@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+.expo/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Hasta fotoğrafları, veri setleri ve model ağırlıkları
+data/
+artifacts/
+results/ornekler.png
+
+# Ders teslim dosyaları (hasta fotoğrafı ve öğrenci bilgisi içerir)
+teslim/
+
+# Çalışma notları
+docs/superpowers/
